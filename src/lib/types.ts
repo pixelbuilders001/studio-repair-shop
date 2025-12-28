@@ -18,6 +18,8 @@ export interface Device {
   expectedPrice: number;
   slaDeadline: string;
   status: DeviceStatus;
+  deviceType?: 'Phone' | 'Laptop';
+  serialNumber?: string;
   inspection?: {
     conditionChecklist: { [key: string]: boolean };
     actualIssues: string[];
