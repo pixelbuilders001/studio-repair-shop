@@ -36,7 +36,7 @@ const commonIssues = {
     { id: 'wont-turn-on', label: 'Won\'t Turn On' },
     { id: 'slow-performance', label: 'Slow Performance' },
     { id: 'broken-screen', label: 'Broken Screen' },
-    { id'keyboard-issues', label: 'Keyboard Not Working' },
+    { id: 'keyboard-issues', label: 'Keyboard Not Working' },
     { id: 'battery-wont-charge', label: 'Battery Won\'t Charge' },
     { id: 'overheating', label: 'Overheating' },
   ]
