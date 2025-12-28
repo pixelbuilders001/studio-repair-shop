@@ -16,7 +16,7 @@ import {
 import { Logo } from '@/components/logo';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { repairPartner } from '@/lib/dummy-data';
-import { LayoutDashboard, Smartphone, Star, LogOut, ChevronDown, Bell } from 'lucide-react';
+import { LayoutDashboard, Smartphone, LogOut, ChevronDown } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
@@ -30,7 +30,6 @@ import { Button } from '../ui/button';
 const menuItems = [
   { href: '/repair/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/repair/devices', label: 'Assigned Devices', icon: Smartphone },
-  { href: '/repair/reputation', label: 'Reputation', icon: Star },
 ];
 
 export function RepairSidebar() {
