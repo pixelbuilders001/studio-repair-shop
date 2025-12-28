@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dev_001",
+      "description": "iPhone 13 Pro",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "phone screen"
+    },
+    {
+      "id": "dev_002",
+      "description": "Samsung Galaxy S22",
+      "imageUrl": "https://images.unsplash.com/photo-1637191083269-c761e7cf0798?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbmRyb2lkJTIwcGhvbmV8ZW58MHx8fHwxNzY2OTIzOTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "android phone"
+    },
+    {
+      "id": "dev_003",
+      "description": "Google Pixel 6",
+      "imageUrl": "https://images.unsplash.com/photo-1612442443556-09b5b309e637?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z29vZ2xlJTIwcGl4ZWx8ZW58MHx8fHwxNzY2ODY1NDA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "google pixel"
+    },
+    {
+      "id": "dev_004",
+      "description": "MacBook Pro 14\" 2021",
+      "imageUrl": "https://images.unsplash.com/photo-1512296014055-b49bbcd707d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXB0b3AlMjBrZXlib2FyZHxlbnwwfHx8fDE3NjY4MzI1NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop keyboard"
+    },
+    {
+      "id": "dev_001_before_1",
+      "description": "iPhone 13 Pro before repair 1",
+      "imageUrl": "https://images.unsplash.com/photo-1731391777974-18f9adb69490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3JhY2tlZCUyMHNjcmVlbnxlbnwwfHx8fDE3NjY5MjcwNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cracked screen"
+    },
+    {
+      "id": "dev_001_before_2",
+      "description": "iPhone 13 Pro before repair 2",
+      "imageUrl": "https://images.unsplash.com/photo-1754821305554-e76d884076db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwaG9uZSUyMGJhY2t8ZW58MHx8fHwxNzY2OTI3MDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone back"
+    },
+    {
+      "id": "dev_003_before",
+      "description": "Google Pixel 6 before repair",
+      "imageUrl": "https://picsum.photos/seed/103-before/600/400",
+      "imageHint": "charging port"
+    },
+    {
+      "id": "dev_003_after",
+      "description": "Google Pixel 6 after repair",
+      "imageUrl": "https://images.unsplash.com/photo-1746005847016-821e22a9e938?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXBhaXJlZCUyMHBob25lfGVufDB8fHx8MTc2NjkyNzA0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "repaired phone"
+    },
+    {
+      "id": "dev_004_before",
+      "description": "MacBook Pro before repair",
+      "imageUrl": "https://picsum.photos/seed/104-before/600/400",
+      "imageHint": "laptop liquid"
+    },
+    {
+      "id": "login-background",
+      "description": "Abstract background for login page",
+      "imageUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMHRlY2h8ZW58MHx8fHwxNzY2ODU0MDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract tech"
+    }
+  ]
 }
